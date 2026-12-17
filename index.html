@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elena Voss — Photographer</title>
+<meta name="description" content="Demo portfolio website for fictional photographer Elena Voss. Weddings, portraits and travel stories.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#top">Elena <span>Voss</span></a>
+  <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav">
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact" class="nav-cta">Book a shoot</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Weddings · Portraits · Travel</p>
+      <h1>Honest light.<br>Quiet moments.<br><em>Lasting frames.</em></h1>
+      <p class="hero-lede">I'm Elena Voss, a photographer chasing golden hour and genuine emotion — turning fleeting glances and faraway places into images you'll keep for a lifetime.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-primary">View portfolio</a>
+        <a href="#packages" class="btn btn-ghost">See packages</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>9+</dt><dd>Years experience</dd></div>
+        <div><dt>240+</dt><dd>Shoots delivered</dd></div>
+        <div><dt>18</dt><dd>Countries visited</dd></div>
+      </dl>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 620" role="img" aria-label="Illustrated sunset over mountains">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f7d9b8"/><stop offset=".55" stop-color="#e99a6c"/><stop offset="1" stop-color="#b65c4a"/>
+          </linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e8a87c"/><stop offset="1" stop-color="#5b3a4a"/>
+          </linearGradient>
+        </defs>
+        <rect width="520" height="620" rx="24" fill="url(#sky)"/>
+        <circle cx="260" cy="300" r="92" fill="#fff3d6" opacity=".95"/>
+        <circle cx="260" cy="300" r="122" fill="#ffe9c4" opacity=".35"/>
+        <path d="M0 380 L130 250 L240 360 L340 230 L520 390 L520 620 L0 620 Z" fill="#6b4152" opacity=".88"/>
+        <path d="M0 450 L160 340 L300 440 L410 350 L520 440 L520 620 L0 620 Z" fill="#3e2a3a"/>
+        <rect y="500" width="520" height="120" fill="url(#sea)" opacity=".55"/>
+        <g stroke="#fff3d6" stroke-width="3" stroke-linecap="round" opacity=".8">
+          <path d="M180 535 h90"/><path d="M230 560 h110"/><path d="M190 585 h70"/>
+        </g>
+        <g fill="#2e1f2c"><path d="M110 150 q14-12 28 0 q-14-4-28 0"/><path d="M360 110 q14-12 28 0 q-14-4-28 0"/><path d="M400 160 q11-10 22 0 q-11-3-22 0"/></g>
+      </svg>
+      <figure class="hero-card">
+        <strong>“She didn't just take photos — she caught how it felt.”</strong>
+        <figcaption>— Amara &amp; Jon, wedding clients</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="section-head">
+      <p class="eyebrow">Selected work</p>
+      <h2>Portfolio</h2>
+      <p>Filter by story type, then click any frame to view it larger.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter portfolio">
+      <button class="filter-btn is-active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="weddings">Weddings</button>
+      <button class="filter-btn" data-filter="portraits">Portraits</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="about-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400"><rect width="400" height="400" rx="20" fill="#efe3d3"/><circle cx="200" cy="150" r="62" fill="#c97b5a"/><path d="M70 400 C90 280 150 240 200 240 C250 240 310 280 330 400 Z" fill="#3e2a3a"/><rect x="158" y="205" width="84" height="54" rx="10" fill="#1f1a22"/><circle cx="200" cy="232" r="18" fill="#f7d9b8"/><circle cx="200" cy="232" r="9" fill="#3e2a3a"/><rect x="182" y="192" width="36" height="14" rx="4" fill="#1f1a22"/></svg>
+    </div>
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Behind the camera</h2>
+      <p>For nine years I've photographed love stories, faces and far-flung landscapes with a simple rule: keep it real. No stiff poses, no forced smiles — just space for people to be themselves while I watch for the light.</p>
+      <p>Based wherever the next story takes me, available for commissions worldwide.</p>
+      <ul class="ticks">
+        <li>Natural, editorial style</li>
+        <li>Full gallery delivered in 14 days</li>
+        <li>Print-ready files included</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages" class="section">
+    <div class="section-head">
+      <p class="eyebrow">Investment</p>
+      <h2>Packages</h2>
+      <p>Simple, transparent pricing. Every package includes an online gallery and print rights.</p>
+    </div>
+    <div class="packages">
+      <article class="package">
+        <h3>Essential</h3><p class="price">$490</p><p class="per">per session</p>
+        <ul><li>2 hours of coverage</li><li>60+ edited images</li><li>Online gallery</li><li>Delivery in 14 days</li></ul>
+        <a href="#contact" class="btn btn-ghost">Choose Essential</a>
+      </article>
+      <article class="package featured">
+        <p class="badge">Most popular</p>
+        <h3>Signature</h3><p class="price">$1,290</p><p class="per">per day</p>
+        <ul><li>Full-day coverage (8h)</li><li>300+ edited images</li><li>Online gallery + USB</li><li>Fine-art mini album</li><li>Delivery in 10 days</li></ul>
+        <a href="#contact" class="btn btn-primary">Choose Signature</a>
+      </article>
+      <article class="package">
+        <h3>Destination</h3><p class="price">$2,490</p><p class="per">per story</p>
+        <ul><li>2 days, anywhere</li><li>500+ edited images</li><li>Second photographer</li><li>Luxury lay-flat album</li><li>Priority delivery</li></ul>
+        <a href="#contact" class="btn btn-ghost">Choose Destination</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div>
+      <p class="eyebrow">Say hello</p>
+      <h2>Let's make<br>something timeless.</h2>
+      <p>Tell me about your day, your portrait idea, or the place you can't stop dreaming about. I reply within two working days.</p>
+      <p class="contact-line">✉ hello@elenavoss.example<br>◎ Available worldwide</p>
+    </div>
+    <form class="contact-form" id="contactForm" novalidate>
+      <label>Your name<input type="text" name="name" required placeholder="Jane Smith"></label>
+      <label>Email<input type="email" name="email" required placeholder="jane@example.com"></label>
+      <label>Shoot type
+        <select name="type"><option>Wedding</option><option>Portrait</option><option>Travel / editorial</option><option>Other</option></select>
+      </label>
+      <label>Your message<textarea name="message" rows="4" required placeholder="Date, place, and the story you want to tell…"></textarea></label>
+      <button type="submit" class="btn btn-primary">Send enquiry</button>
+      <p class="form-note" id="formNote" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Elena <span>Voss</span></p>
+  <p>Weddings · Portraits · Travel — available worldwide.</p>
+  <p class="demo-label">Demo project — fictional photographer, created for portfolio demonstration. No real bookings.</p>
+  <p class="copy">© <span id="year"></span> Elena Voss (fictional). All artwork generated with CSS/SVG.</p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous">‹</button>
+  <figure class="lb-figure"><div class="lb-art" id="lbArt"></div><figcaption id="lbCaption"></figcaption></figure>
+  <button class="lb-next" aria-label="Next">›</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
